@@ -12,7 +12,7 @@ A purpose-driven, indigenous-owned alternative energy company website built on p
 
 You can view the fully deployed website here:
 
-**Live URL:** `[INSERT YOUR HOSTED SITE LINK HERE, e.g., https://www.christkingdomenergies.com]`
+**Live URL:** `[https://obuskid02.github.io/week-8-web-development/contact.html]`
 
 -----
 
