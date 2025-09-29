@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Christ Kingdom Energies limited</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+              <a href="index.html"><img src="images/bg-logo_2-removebg-preview.png" alt="Christ kingdom Energies" style="width:150px; height:150px; border-radius:50%; object-fit:cover;"></a>
+             </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Products</a></li>
+                <li><a href="sustainability.html">sustainability</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <img src="images/contact-banner.png" alt="Modern office lobby">
+            <div class="banner-text">
+                <h1>Connect With Our Team</h1>
+                <p>Whether for business inquiries, career opportunities, or community partnership—we're here to listen.</p>
+            </div>
+        </section>
+
+        <section id="contact-details" class="content-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Our Headquarters</h2>
+                        <p class="address-line"><strong>Christ Kingdom Towers (Placeholder)</strong></p>
+                        <address>
+                            Plot 123 Kingdom Drive, <br>
+                            Victoria Island, Lagos, <br>
+                            Nigeria.
+                        </address>
+                        <p><strong>Phone:</strong> +234 (913) 712 1159 (General Enquiries)</p>
+                        <p><strong>Email:</strong> <a href="mailto:info@ckenergyltd.com">info@ckenergyltd.com</a></p>
+                        
+                        <h2>Other Contacts</h2>
+                        <p><strong>Media Relations:</strong> <a href="mailto:media@ckenergyltd.com">media@ckenergyltd.com</a></p>
+                        <p><strong>Career Opportunities:</strong> <a href="mailto:careers@ckenergyltd.com">careers@ckenergyltd.com</a></p>
+                    </div>
+
+                    <div class="contact-form-area">
+                        <h2>Send Us a Message</h2>
+                        <form action="/submit-contact" method="POST" class="contact-form">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Select an Inquiry Type</option>
+                                <option value="business">Business & Products Inquiry</option>
+                                <option value="media">Media & Press Inquiry</option>
+                                <option value="community">Community/CSR Partnership</option>
+                                <option value="general">General Question</option>
+                            </select>
+
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+
+                            <button type="submit" class="button">Submit Message</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="location-map">
+                    <h2>Find Us</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15854.76103608144!2d3.38466605!3d6.438510849999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b1a3e6f6581%3A0xc6c7b91e138a2e1d!2sVictoria%20Island%20106104%2C%20Lagos!5e0!3m2!1sen!2sng!4v1716918804368!5m2!1sen!2sng" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column footer-company-info">
+                <div class="footer-logo">
+                    <img src="images/ck-logo-removebg-preview.png" alt="Christ Kingdom energy" style="width: 150px; height:150px; border-radius:50%; object-fit:cover;">
+                    <span class="company-name">Christ Kingdom Energy</span>
+                </div>
+                <p>
+                    Christ Kingdom Energy is a purpose-driven, indigenous-owned alternative energy company, headquartered in Nigeria. We are led by a management team with deep experience in ethical energy production, responsible stewardship, and local value creation.
+                </p>
+            </div>
+            <div class="footer-column footer-quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="operations.html">Operations</a></li>
+                    <li><a href="sustainability.html">Stewardship</a></li>
+                    <li><a href="impact.html">Community Impact</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-address">
+                <h4>Headquarters</h4>
+                <p class="address-line">CK Towers (Placeholder)</p>
+                <address>
+                    Plot 123 Kingdom Drive, <br>
+                    Victoria Island, Lagos, <br>
+                    Nigeria.
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Christ Kingdom Energy Limited. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script defer src="script/script.js"></script>
+</body>
+</html>
